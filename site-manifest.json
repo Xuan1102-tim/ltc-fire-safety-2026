@@ -1,6 +1,6 @@
 {
-  "version": "1.4.0",
-  "releaseSha256": "7fc57011e33b2be1012ac27415b27e48cb07d0011d535a22143375ae5fd3b720",
+  "version": "1.4.1",
+  "releaseSha256": "f72357ff17b6af73f00ec1c49b241d921485a6ca3053dbcc27589e92db425c8b",
   "scenes": 75,
   "embeddedMedia": false,
   "videoLoading": "on user playback",
@@ -227,8 +227,8 @@
     },
     {
       "file": "index.html",
-      "bytes": 1352036,
-      "sha256": "d7d109a7eb4baede0f1779805c654c89aeb764e136c362e7c07d26db568f2477"
+      "bytes": 1353658,
+      "sha256": "5aa9d2ffa6bd0e9af0a55f5322acb87b2d4806f73d29065b4dd7b65149cb4940"
     },
     {
       "file": "questions.html",
