@@ -1,6 +1,6 @@
 {
-  "version": "1.4.1",
-  "releaseSha256": "f72357ff17b6af73f00ec1c49b241d921485a6ca3053dbcc27589e92db425c8b",
+  "version": "1.4.2",
+  "releaseSha256": "2d105c0d57dc83ede105efe931daad41e70dc1683e7ea5cb0493834913e81494",
   "scenes": 75,
   "embeddedMedia": false,
   "videoLoading": "on user playback",
@@ -196,11 +196,6 @@
       "sha256": "5d683a5c80d1df226173980a028dc4a9841d7f55a1c3b0ca859338ae299322d3"
     },
     {
-      "file": "assets/images/bodybuilding-7-poses.gif",
-      "bytes": 1546698,
-      "sha256": "7c3fb3d46da1dbf7cdc28d6f9ae5b5ed0747198771cbbcc5585cb4ca6ed4028a"
-    },
-    {
       "file": "assets/videos/earthquake-drop-cover-hold.mp4",
       "bytes": 6420543,
       "sha256": "ea6f445c0db0dc2907d65cbd4614a0da29425f5daea9b5ce642c5f0e643ed1c7"
@@ -227,8 +222,8 @@
     },
     {
       "file": "index.html",
-      "bytes": 1353658,
-      "sha256": "5aa9d2ffa6bd0e9af0a55f5322acb87b2d4806f73d29065b4dd7b65149cb4940"
+      "bytes": 1353194,
+      "sha256": "a455a37d40b7b839eaed1b52b26a316ba97b2ab38dd9da2fd7d637e1b233df9b"
     },
     {
       "file": "questions.html",
